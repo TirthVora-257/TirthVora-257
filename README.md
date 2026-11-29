@@ -45,6 +45,6 @@ Beyond code, I've worked in startup incubation at **riidl** and event marketing 
 
 Open to learning, collaborating and building something new.
 
-[voratirth257@gmail.com**](mailto:voratirth257@gmail.com)
+[**voratirth257@gmail.com**](mailto:voratirth257@gmail.com)
 
 </div>
